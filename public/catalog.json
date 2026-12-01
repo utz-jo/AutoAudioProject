@@ -1,0 +1,14 @@
+{
+  "versao": 1,
+  "observacao": "Catálogo de exemplo com valores típicos de mercado e preços fictícios. Será substituído pelo catálogo cadastrado no painel.",
+  "produtos": [
+    { "id": "ex-teto-65", "marca": "Exemplo", "modelo": "Teto 6,5\" coaxial", "kind": "teto", "sens": 89, "pmax": 30, "ah": 100, "av": 100, "preco": 320, "unidade": "caixa" },
+    { "id": "ex-teto-8", "marca": "Exemplo", "modelo": "Teto 8\" coaxial", "kind": "teto", "sens": 91, "pmax": 60, "ah": 90, "av": 90, "preco": 520, "unidade": "caixa" },
+    { "id": "ex-parede-5", "marca": "Exemplo", "modelo": "Parede 5\" bidirecional", "kind": "parede", "sens": 88, "pmax": 40, "ah": 90, "av": 90, "preco": 450, "unidade": "caixa" },
+    { "id": "ex-parede-8", "marca": "Exemplo", "modelo": "Parede 8\" 2 vias", "kind": "parede", "sens": 92, "pmax": 100, "ah": 80, "av": 80, "preco": 980, "unidade": "caixa" },
+    { "id": "ex-ps-12", "marca": "Exemplo", "modelo": "Point source 12\"", "kind": "ps", "sens": 97, "pmax": 400, "ah": 90, "av": 60, "preco": 4800, "unidade": "caixa" },
+    { "id": "ex-ps-15", "marca": "Exemplo", "modelo": "Point source 15\"", "kind": "ps", "sens": 99, "pmax": 600, "ah": 60, "av": 40, "preco": 7200, "unidade": "caixa" },
+    { "id": "ex-la-8", "marca": "Exemplo", "modelo": "Line array 2×8\"", "kind": "la", "sens": 98, "pmax": 400, "ah": 100, "av": 10, "eh": 0.25, "preco": 9500, "unidade": "elemento" },
+    { "id": "ex-la-10", "marca": "Exemplo", "modelo": "Line array 2×10\"", "kind": "la", "sens": 100, "pmax": 700, "ah": 90, "av": 10, "eh": 0.3, "preco": 14000, "unidade": "elemento" }
+  ]
+}
